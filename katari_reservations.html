@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katari - Reservations</title>
+<link rel="stylesheet" href="katari_styles.css">
+</head>
+<body>
+<header>
+  <div class="logo">KATARI</div>
+  <nav>
+    <a href="katari_home.html">Home</a>
+    <a href="katari_about.html">About</a>
+    <a href="katari_order.html">Order</a>
+    <a href="katari_reservations.html">Reservations</a>
+  </nav>
+</header>
+<section class="reservations">
+  <h1>Reserve a Table</h1>
+  <form class="reserve-form">
+    <label>Name</label>
+    <input type="text" required>
+
+    <label>Date</label>
+    <input type="date" required>
+
+    <label>Time</label>
+    <input type="time" required>
+
+    <label>Party Size</label>
+    <select>
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5+</option>
+    </select>
+
+    <button type="submit">Reserve Table</button>
+  </form>
+</section>
+</body>
+</html>
